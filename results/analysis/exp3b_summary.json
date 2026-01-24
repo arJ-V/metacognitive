@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "false_positive_rate": 0.8791208791208791,
+    "overall_accuracy": 0.8550531914893617
+  },
+  "treatment": {
+    "false_positive_rate": 0.985,
+    "overall_accuracy": 0.9475
+  },
+  "improvement": {
+    "false_positive_rate_reduction": -0.10587912087912088,
+    "net_problem_improvements": 77
+  }
+}

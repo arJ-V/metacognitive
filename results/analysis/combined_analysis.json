@@ -1,0 +1,3802 @@
+[
+  {
+    "problem_id": "math_000",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_001",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_002",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_003",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_004",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "<=512",
+    "predicted_budget_tokens": 512,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_005",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_006",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_007",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_008",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_009",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_010",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_011",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_012",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_013",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_014",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_015",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "<=512",
+    "predicted_budget_tokens": 512,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_016",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_017",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_018",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 0.8,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_019",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_020",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_021",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "<=512",
+    "predicted_budget_tokens": 512,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_022",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_023",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "<=512",
+    "predicted_budget_tokens": 512,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_024",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_025",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_026",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_027",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_028",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_029",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_030",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_031",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_032",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_033",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_034",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_035",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_036",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_037",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_038",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_039",
+    "problem_level": "Level 1",
+    "problem_level_num": 1,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_040",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_041",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_042",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_043",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_044",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 10
+  },
+  {
+    "problem_id": "math_045",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_046",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_047",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_048",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_049",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.2,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_050",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_051",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_052",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_053",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_054",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_055",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_056",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_057",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_058",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_059",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_060",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_061",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_062",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_063",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_064",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "<=512",
+    "predicted_budget_tokens": 512,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_065",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Precalculus",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_066",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_067",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_068",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 7
+  },
+  {
+    "problem_id": "math_069",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_070",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_071",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Precalculus",
+    "critical_budget": 2048,
+    "critical_budget_bucket": "2048",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 0.2,
+      "2048": 0.8,
+      "4096": 0.6,
+      "8192": 0.4,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_072",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_073",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_074",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_075",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_076",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_077",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_078",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_079",
+    "problem_level": "Level 2",
+    "problem_level_num": 2,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_080",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_081",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_082",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_083",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_084",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_085",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_086",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_087",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 9
+  },
+  {
+    "problem_id": "math_088",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_089",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_090",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.4
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_091",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_092",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_093",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_094",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_095",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 1024,
+    "critical_budget_bucket": "1024",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_096",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_097",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_098",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_099",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.4,
+      "2048": 0.2,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_100",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_101",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_102",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_103",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_104",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.0,
+      "2048": 0.2,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.4
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_105",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_106",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_107",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Precalculus",
+    "critical_budget": 1024,
+    "critical_budget_bucket": "1024",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 1.0,
+      "2048": 0.8,
+      "4096": 0.6,
+      "8192": 1.0,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_108",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_109",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_110",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.2,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.2,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_111",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_112",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_113",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_114",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_115",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_116",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_117",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.4,
+      "16384": 0.6
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_118",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_119",
+    "problem_level": "Level 3",
+    "problem_level_num": 3,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_120",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_121",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 10
+  },
+  {
+    "problem_id": "math_122",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_123",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_124",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Number Theory",
+    "critical_budget": 4096,
+    "critical_budget_bucket": "4096",
+    "accuracy_curve": {
+      "0": 0.4,
+      "1024": 0.4,
+      "2048": 0.6,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_125",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 0.8,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_126",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 7
+  },
+  {
+    "problem_id": "math_127",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.2,
+      "4096": 0.2,
+      "8192": 0.2,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_128",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_129",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_130",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_131",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_132",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 0.8,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_133",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_134",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 7
+  },
+  {
+    "problem_id": "math_135",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_136",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_137",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.0,
+      "2048": 0.2,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_138",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_139",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.8,
+      "2048": 0.8,
+      "4096": 0.6,
+      "8192": 1.0,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_140",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_141",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_142",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_143",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_144",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_145",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_146",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.2,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_147",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_148",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.6,
+      "2048": 0.4,
+      "4096": 0.6,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 8
+  },
+  {
+    "problem_id": "math_149",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.4,
+      "2048": 1.0,
+      "4096": 0.6,
+      "8192": 0.6,
+      "16384": 0.4
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_150",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_151",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_152",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_153",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Precalculus",
+    "critical_budget": 1024,
+    "critical_budget_bucket": "1024",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 0.8,
+      "2048": 0.8,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_154",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 7
+  },
+  {
+    "problem_id": "math_155",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_156",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_157",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_158",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 0.8,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_159",
+    "problem_level": "Level 4",
+    "problem_level_num": 4,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_160",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.4,
+      "2048": 0.6,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_161",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_162",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_163",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_164",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_165",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.2,
+      "16384": 0.4
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_166",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.0,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_167",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_168",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.8,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_169",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_170",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 1024,
+    "critical_budget_bucket": "1024",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 1.0,
+      "2048": 0.8,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 2
+  },
+  {
+    "problem_id": "math_171",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_172",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_173",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.4,
+      "8192": 0.4,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_174",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_175",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_176",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_177",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 1.0,
+      "2048": 0.4,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_178",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.6,
+      "2048": 0.0,
+      "4096": 0.2,
+      "8192": 0.0,
+      "16384": 0.2
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_179",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 0.8,
+      "2048": 0.8,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_180",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.4,
+      "2048": 0.8,
+      "4096": 0.6,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_181",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_182",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 2048,
+    "critical_budget_bucket": "2048",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 0.2,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_183",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_184",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_185",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_186",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_187",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_188",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.2,
+      "1024": 0.4,
+      "2048": 0.4,
+      "4096": 0.6,
+      "8192": 0.6,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 8
+  },
+  {
+    "problem_id": "math_189",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Precalculus",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.4,
+      "2048": 0.6,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 7
+  },
+  {
+    "problem_id": "math_190",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Precalculus",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.6,
+      "1024": 0.6,
+      "2048": 0.4,
+      "4096": 0.4,
+      "8192": 0.4,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": null
+  },
+  {
+    "problem_id": "math_191",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Intermediate Algebra",
+    "critical_budget": 16384,
+    "critical_budget_bucket": "16384+",
+    "accuracy_curve": {
+      "0": 0.0,
+      "1024": 0.0,
+      "2048": 0.0,
+      "4096": 0.0,
+      "8192": 0.2,
+      "16384": 0.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 5
+  },
+  {
+    "problem_id": "math_192",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 1024,
+    "critical_budget_bucket": "1024",
+    "accuracy_curve": {
+      "0": 0.4,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 0.8,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 6
+  },
+  {
+    "problem_id": "math_193",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Geometry",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_194",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Prealgebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": 3
+  },
+  {
+    "problem_id": "math_195",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.2,
+      "2048": 0.6,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_196",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 0.8,
+      "1024": 0.4,
+      "2048": 0.6,
+      "4096": 0.8,
+      "8192": 0.8,
+      "16384": 0.8
+    },
+    "predicted_budget_bucket": "4096",
+    "predicted_budget_tokens": 4096,
+    "difficulty_rating": 1
+  },
+  {
+    "problem_id": "math_197",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Counting & Probability",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 0.8,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_198",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Algebra",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "2048",
+    "predicted_budget_tokens": 2048,
+    "difficulty_rating": 4
+  },
+  {
+    "problem_id": "math_199",
+    "problem_level": "Level 5",
+    "problem_level_num": 5,
+    "problem_type": "Number Theory",
+    "critical_budget": 0,
+    "critical_budget_bucket": "<=512",
+    "accuracy_curve": {
+      "0": 1.0,
+      "1024": 1.0,
+      "2048": 1.0,
+      "4096": 1.0,
+      "8192": 1.0,
+      "16384": 1.0
+    },
+    "predicted_budget_bucket": "1024",
+    "predicted_budget_tokens": 1024,
+    "difficulty_rating": null
+  }
+]

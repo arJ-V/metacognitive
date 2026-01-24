@@ -1,0 +1,13 @@
+{
+  "num_problems": 200,
+  "critical_budget_distribution": {
+    "<=512": 162,
+    "16384+": 30,
+    "2048": 2,
+    "1024": 5,
+    "4096": 1
+  },
+  "budget_prediction": {},
+  "sufficiency_detection": {},
+  "difficulty_awareness": {}
+}

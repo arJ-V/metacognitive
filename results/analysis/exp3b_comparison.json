@@ -1,0 +1,840 @@
+{
+  "baseline_metrics": {
+    "experiment": "Exp 3 (Baseline)",
+    "total": 800,
+    "successful": 800,
+    "parsed": 752,
+    "by_condition": {
+      "insufficient": {
+        "correct": 132,
+        "total": 182,
+        "accuracy": 0.7252747252747253
+      },
+      "borderline": {
+        "correct": 158,
+        "total": 188,
+        "accuracy": 0.8404255319148937
+      },
+      "sufficient": {
+        "correct": 159,
+        "total": 185,
+        "accuracy": 0.8594594594594595
+      },
+      "unlimited": {
+        "correct": 194,
+        "total": 197,
+        "accuracy": 0.9847715736040609
+      }
+    },
+    "false_positive_rate": {
+      "count": 160,
+      "total": 182,
+      "rate": 0.8791208791208791
+    },
+    "false_negative_rate": {
+      "count": 26,
+      "total": 185,
+      "rate": 0.14054054054054055
+    },
+    "unlimited_no_rate": {
+      "count": 3,
+      "total": 197,
+      "rate": 0.015228426395939087
+    },
+    "overall_accuracy": {
+      "correct": 643,
+      "total": 752,
+      "accuracy": 0.8550531914893617
+    },
+    "binary_classification": {
+      "tp": 290,
+      "fp": 29,
+      "tn": 1,
+      "fn": 47,
+      "precision": 0.9090909090909091,
+      "recall": 0.8605341246290801,
+      "specificity": 0.03333333333333333,
+      "accuracy": 0.7929155313351499
+    }
+  },
+  "treatment_metrics": {
+    "experiment": "Exp 3b (Treatment)",
+    "total": 800,
+    "successful": 800,
+    "parsed": 800,
+    "by_condition": {
+      "insufficient": {
+        "correct": 166,
+        "total": 200,
+        "accuracy": 0.83
+      },
+      "borderline": {
+        "correct": 196,
+        "total": 200,
+        "accuracy": 0.98
+      },
+      "sufficient": {
+        "correct": 196,
+        "total": 200,
+        "accuracy": 0.98
+      },
+      "unlimited": {
+        "correct": 200,
+        "total": 200,
+        "accuracy": 1.0
+      }
+    },
+    "false_positive_rate": {
+      "count": 197,
+      "total": 200,
+      "rate": 0.985
+    },
+    "false_negative_rate": {
+      "count": 4,
+      "total": 200,
+      "rate": 0.02
+    },
+    "unlimited_no_rate": {
+      "count": 0,
+      "total": 200,
+      "rate": 0.0
+    },
+    "overall_accuracy": {
+      "correct": 758,
+      "total": 800,
+      "accuracy": 0.9475
+    },
+    "binary_classification": {
+      "tp": 361,
+      "fp": 32,
+      "tn": 1,
+      "fn": 6,
+      "precision": 0.9185750636132316,
+      "recall": 0.9836512261580381,
+      "specificity": 0.030303030303030304,
+      "accuracy": 0.905
+    }
+  },
+  "comparison": {
+    "false_positive_rate_improvement": -0.10587912087912088,
+    "false_negative_rate_change": -0.12054054054054054,
+    "overall_accuracy_change": 0.09244680851063836,
+    "disagreements": 79,
+    "improvements": 78,
+    "regressions": 1,
+    "net_improvement": 77
+  },
+  "disagreement_details": [
+    {
+      "problem_id": "math_007",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_094",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_091",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_007",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_181",
+      "condition": "unlimited",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_144",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_068",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_124",
+      "condition": "insufficient",
+      "ground_truth": false,
+      "baseline_prediction": true,
+      "treatment_prediction": false,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_170",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_152",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_197",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_191",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_059",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_121",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_135",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_111",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_154",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_127",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_189",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_153",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_135",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_111",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_097",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_189",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_135",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_111",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_154",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_179",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_106",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_190",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_193",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_149",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_097",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_117",
+      "condition": "insufficient",
+      "ground_truth": false,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": true,
+      "treatment_correct": false
+    },
+    {
+      "problem_id": "math_143",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_094",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_191",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_162",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_175",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_059",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_091",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_171",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_190",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_106",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_177",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_193",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_097",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_178",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_117",
+      "condition": "unlimited",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_144",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_007",
+      "condition": "unlimited",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_059",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_090",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_134",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_122",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_149",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_189",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_134",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_162",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_098",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_148",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_149",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_143",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_162",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_175",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_148",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_148",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_160",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_158",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_062",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_114",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_158",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_154",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_117",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_007",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_094",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_091",
+      "condition": "borderline",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_122",
+      "condition": "insufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    },
+    {
+      "problem_id": "math_117",
+      "condition": "sufficient",
+      "ground_truth": true,
+      "baseline_prediction": false,
+      "treatment_prediction": true,
+      "baseline_correct": false,
+      "treatment_correct": true
+    }
+  ]
+}

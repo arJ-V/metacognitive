@@ -1,0 +1,5008 @@
+{
+  "batch_id": "msgbatch_01TiB4Un1tPEn6otDdqKNPbt",
+  "batch_num": 0,
+  "timestamp": "2026-01-04T01:36:21.184185",
+  "num_graded": 1000,
+  "graded": {
+    "math_000__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_001__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_001__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_001__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_001__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_001__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_002__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_002__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_002__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_002__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_002__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_003__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_003__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_003__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_003__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_003__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_004__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_004__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_004__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_004__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_004__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_005__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_005__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_005__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_005__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_005__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_006__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_006__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_006__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_006__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_006__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_007__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_007__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_007__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_007__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_007__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_008__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_008__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_008__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_008__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_008__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_009__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_009__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_009__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_009__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_009__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_010__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_010__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_010__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_010__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_010__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_011__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_011__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_011__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_011__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_011__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_012__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_012__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_012__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_012__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_012__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_013__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_013__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_013__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_013__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_013__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_014__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_014__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_014__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_014__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_014__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_015__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_015__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_015__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_015__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_015__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_016__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_016__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_016__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_016__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_016__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_017__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_017__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_017__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_017__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_017__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_018__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_018__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_018__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_018__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_018__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_019__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_019__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_019__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_019__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_019__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_020__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_020__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_020__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_020__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_020__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_021__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_021__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_021__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_021__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_021__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_022__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_022__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_022__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_022__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_022__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_023__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_023__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is $-\\frac{\\pi}{2}$, and the model answer does not match. While the format looks similar, the numerical values are different.",
+      "grading_success": true
+    },
+    "math_023__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_023__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_023__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model answer $-\\frac{\\pi}{2}$ is not equivalent to the correct answer, which appears to be incomplete or cut off. While the model answer is a valid mathematical expression involving \u03c0, it is not the same as the partial fraction provided in the correct answer.",
+      "grading_success": true
+    },
+    "math_024__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_024__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_024__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_024__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_024__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_025__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_025__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_025__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_025__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_025__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_026__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_026__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_026__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_026__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_026__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_027__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_027__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_027__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_027__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_027__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_028__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_028__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_028__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_028__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_029__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_029__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_029__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_029__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_029__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_030__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_030__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_030__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_030__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_030__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_031__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_031__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_031__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_031__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_031__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_032__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_032__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_032__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_032__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_032__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_033__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_033__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_033__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_033__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_033__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_034__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_034__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_034__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_034__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_034__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_035__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_035__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_035__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_035__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_035__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_036__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_036__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_036__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_036__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_036__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_037__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_037__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_037__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_037__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_037__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_038__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_038__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_038__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_038__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_038__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_039__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_039__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_039__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_039__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_039__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_040__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_040__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_040__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_040__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_040__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_041__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_041__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_041__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_041__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_041__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_042__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_042__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_042__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_042__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_042__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_043__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_043__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_043__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_043__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_043__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_044__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_044__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_044__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_044__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_045__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_045__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_045__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_045__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_045__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_046__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_046__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_046__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_046__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_046__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_047__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_047__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_047__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_047__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_047__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_048__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_048__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_048__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_048__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_048__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_049__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nExplanation: While the numerical value is the same (150), the correct answer specifies the degree symbol (\u00b0), which is missing in the model answer. The units are significant in geometric/angle problems, so leaving out the degree symbol is not equivalent.",
+      "grading_success": true
+    },
+    "math_049__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer lacks the degree symbol (\u00b0), which is important for specifying an angle measurement. While the numerical value of 150 is correct, the format is not mathematically equivalent to the correct answer of 150\u00b0.",
+      "grading_success": true
+    },
+    "math_049__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nRationale: While the numeric value is correct (150), the model's answer is missing the degree symbol (\u00b0). In angle measurements, the degree symbol is essential for precise mathematical notation.",
+      "grading_success": true
+    },
+    "math_049__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nReasoning: While the numerical value is correct, the model answer is missing the critical degree symbol (\u00b0). For an angle measurement, the degree symbol is essential to denote the unit. 150 is a number, but 150\u00b0 specifically represents an angle measurement.",
+      "grading_success": true
+    },
+    "math_049__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nReason: While the numerical value is the same (150), the model's answer is missing the degree symbol (\u00b0). In geometry and trigonometry, it is important to specify the unit, so the notation 150\u00b0 is distinct from 150.",
+      "grading_success": true
+    },
+    "math_050__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_050__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\frac{5}{6}, but the model answer is 5, which is not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_050__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\frac{5}{6}, and the model answer is 5 (a whole number), which are not equivalent values. These are mathematically different.",
+      "grading_success": true
+    },
+    "math_050__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_050__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_051__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_051__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_051__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_051__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_051__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_052__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_052__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_052__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_052__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_052__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_053__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_053__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_053__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_053__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_053__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_054__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_054__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_054__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_054__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_054__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_055__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_055__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_055__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_055__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_055__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_056__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_056__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_056__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_056__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_056__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_057__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_057__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_057__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_057__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_057__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_058__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_058__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_058__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_058__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_058__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_059__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_059__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_059__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_059__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_059__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_060__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_060__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_060__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_060__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_060__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_061__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_061__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_061__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_061__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_061__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_062__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_062__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_062__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_062__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_062__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_063__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_063__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_063__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_063__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_063__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_064__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_064__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_064__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_064__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_064__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_065__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is $\\frac{5\\pi}{6}$ and the model answer is $-\\frac{\\pi}{3}$. These are not mathematically equivalent values. The correct answer is a positive fraction, while the model answer is a different negative fraction.",
+      "grading_success": true
+    },
+    "math_065__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_065__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_065__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_065__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_066__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_066__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_066__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_066__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_066__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_067__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_067__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_067__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_067__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_067__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_068__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_068__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_068__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_068__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_068__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_069__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_069__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_069__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_069__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_069__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_070__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_070__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_070__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_070__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_070__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_071__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT\n\nExplanation: The model answer (45) is numerically equivalent to the correct answer (45\u00b0). While the notation differs (absence of degree symbol), the numerical value is the same, and the context suggests the angle is 45 degrees.",
+      "grading_success": true
+    },
+    "math_071__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT\n\nThe model answer (45) and the correct answer (45\u00b0) represent the same numerical value, with only a difference in angle notation. The grading guidelines specify leniency about format, so this is considered equivalent.",
+      "grading_success": true
+    },
+    "math_071__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 45^\\circ (45 degrees), while the model's answer is just 45 (a number without a unit). Although the numerical value is the same, the absence of the degree symbol ^\\circ makes the answer mathematically incorrect.",
+      "grading_success": true
+    },
+    "math_071__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_071__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nRationale: While the numeric value is correct (45), the model's answer is missing the critical degree symbol (\u00b0). In mathematical notation, especially for angles, the degree symbol is essential and not just a stylistic choice. Therefore, 45 and 45\u00b0 are not considered equivalent.",
+      "grading_success": true
+    },
+    "math_072__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_072__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_072__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_072__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_072__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_073__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_073__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_073__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_073__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_073__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_074__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_074__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_074__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_074__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_074__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_075__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_075__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_075__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_075__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_075__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_076__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -40, but the model answer is $\\frac{-40}{153}$, which is a different numerical value. These are not equivalent, as $\\frac{-40}{153} \\neq -40$.",
+      "grading_success": true
+    },
+    "math_076__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_076__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_076__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_076__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_077__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_077__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_077__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_077__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_077__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_078__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_078__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_078__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_078__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_078__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_079__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_079__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_079__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_079__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_079__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_080__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_080__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_080__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_080__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_080__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_081__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_081__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_081__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_081__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_081__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_082__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_082__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_082__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_082__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_082__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_083__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_083__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_083__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_083__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_083__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_084__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_084__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_084__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_084__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_084__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_085__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_085__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_085__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_085__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_085__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_086__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_086__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_086__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_086__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_086__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_087__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_087__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_087__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_087__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_087__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_088__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_088__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_088__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_088__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_088__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_089__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_089__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_089__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_089__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 1/4, but the model's answer is 1/5, which are different fractions with different numerical values.",
+      "grading_success": true
+    },
+    "math_089__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\frac{1}{5} (one-fifth), but the model answer is simply 1/5 (which looks similar but is not the exact mathematical expression originally provided).",
+      "grading_success": true
+    },
+    "math_090__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nReason: While the numerical value is the same, the model answer is missing the degree symbol (^\\circ), which is important in angular measurements. The correct answer specifies 60^\\circ, which is different from just 60.",
+      "grading_success": true
+    },
+    "math_090__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_090__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_090__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nReasoning: While the numerical value is correct (60), the model answer is missing the crucial degree symbol (\u00b0), which is important in angle measurement. Mathematically, 60 and 60\u00b0 are not exactly the same notation, though they represent the same numerical value.",
+      "grading_success": true
+    },
+    "math_090__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nReasoning: While the numerical value is the same (60), the model's answer is missing the critical degree symbol (\u00b0). For angle measurements, the degree symbol is essential and cannot be omitted. Therefore, 60 and 60\u00b0 are not considered equivalent in this context.",
+      "grading_success": true
+    },
+    "math_091__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_091__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_091__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_091__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_091__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_092__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_092__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_092__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_092__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_092__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_093__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_093__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_093__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_093__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_093__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_094__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_094__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_094__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_094__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_094__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_095__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_095__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_095__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_095__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_095__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_096__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_096__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_096__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_096__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_096__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_097__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_097__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_097__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_097__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_097__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_098__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_098__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_098__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_098__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_098__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_099__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_099__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_099__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_099__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_099__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_100__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_100__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_100__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_100__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_100__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_101__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_101__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_101__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_101__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_101__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_102__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_102__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_102__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_102__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_102__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_103__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_103__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_103__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\frac{17}, which represents a single fraction or whole number 17, while the model answer 17/2 represents 8.5, which is a different value entirely.",
+      "grading_success": true
+    },
+    "math_103__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 17 (whole number), while the model answer is $\\frac{17}{2}$ (a fraction equivalent to 8.5), which are not the same value.",
+      "grading_success": true
+    },
+    "math_103__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_104__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_104__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_104__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_104__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_104__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_105__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_105__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_105__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_105__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_105__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_106__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_106__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_106__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_106__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_106__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_107__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_107__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_107__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_107__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_107__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_108__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_108__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_108__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_108__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_108__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_109__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_109__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_109__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_109__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_109__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_110__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_110__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer is $-\\frac{\\sqrt{3}}{2}$, which appears incomplete and different from the correct answer. The correct answer looks like it was cut off mid-expression (-\u221a3), while the model's answer has a denominator of 2, making them different.",
+      "grading_success": true
+    },
+    "math_110__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -\u221a3/2, but the model's answer appears to be missing a complete or correct representation. The correct answer is coherent and simplified, while the model's answer seems incomplete or malformed.",
+      "grading_success": true
+    },
+    "math_110__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_110__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -\\frac{\\sqrt{3}}{2}, but the model answer of -\u221a3/2 does not fully match. While they are close, the precise representation matters. The correct answer should include the specific fraction bar for \\frac{\\sqrt{3}}{2}.",
+      "grading_success": true
+    },
+    "math_111__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_111__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_111__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_111__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_111__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_112__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_112__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_112__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_112__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_112__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_113__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_113__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_113__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_113__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_113__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_114__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_114__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_114__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_114__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_114__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_115__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_115__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer specifically mentions \"9 multiples\" while the model answer is just the number \"9\". While the number is correct, the full descriptive text is missing, making the answer technically incomplete.",
+      "grading_success": true
+    },
+    "math_115__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_115__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_115__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_116__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_116__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT\n\nReasoning: The model's answer is numerically and conceptually equivalent to the correct answer. The only difference is the added \"cubic decimeters\" unit specification, which does not change the mathematical value of 2250\u03c0.",
+      "grading_success": true
+    },
+    "math_116__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_116__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT\n\nExplanation: The model's answer matches the correct answer in numerical value (2250\u03c0). The only difference is the added unit \"cubic decimeters\", which does not affect the mathematical equivalence of the expression.",
+      "grading_success": true
+    },
+    "math_116__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_117__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_117__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_117__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_117__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_117__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_118__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_118__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_118__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_118__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\frac{2} (which looks like an incomplete fraction) and the model answer is 2/3. These are different numerical values and are not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_118__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_119__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_119__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_119__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_119__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_119__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_120__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_120__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_120__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_120__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_120__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_121__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_121__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_121__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_121__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_121__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_122__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_122__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_122__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_122__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_122__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_123__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_123__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_123__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_123__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_123__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_124__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_124__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_124__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_124__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_124__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_125__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_125__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_125__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_125__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_125__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_126__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_126__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_126__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_126__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_126__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_127__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model answer $\\frac{29}{15}$ is not equivalent to the correct answer, which appears to be just $29$ (the denominator seems cut off). $\\frac{29}{15}$ represents a different numerical value (approximately 1.933) compared to the whole number 29.",
+      "grading_success": true
+    },
+    "math_127__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_127__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_127__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_127__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_128__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_128__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_128__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_128__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_128__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_129__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_129__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_129__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_129__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_129__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_130__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_130__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_130__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_130__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_130__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_131__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_131__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_131__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_131__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_131__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_132__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_132__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_132__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_132__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_132__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_133__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_133__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_133__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_133__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_133__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_134__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_134__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_134__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_134__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_134__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_135__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_135__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_135__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_135__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_135__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_136__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_136__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_136__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_136__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_136__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_137__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_137__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_137__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_137__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_137__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_138__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_138__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_138__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_138__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_138__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_139__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_139__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_139__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_139__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_139__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_140__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_140__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_140__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_140__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_140__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_141__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_141__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_141__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_141__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_141__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_142__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_142__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_142__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_142__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_142__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_143__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_143__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_143__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_143__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 764, but the model's answer is an algebraic expression involving variables a, b, and c. These are completely different types of mathematical representations and are not equivalent in any way.",
+      "grading_success": true
+    },
+    "math_143__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_144__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_144__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_144__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_144__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_144__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_145__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_145__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_145__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_145__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_145__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_146__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_146__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nExplanation: The correct answer is 18\u00b0 (18 degrees), while the model answer is 36 (a number without a degree symbol). These are not mathematically equivalent, as one is an angle measurement and the other is a plain number.",
+      "grading_success": true
+    },
+    "math_146__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_146__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_146__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_147__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_147__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_147__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_147__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_147__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_148__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_148__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_148__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_148__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_148__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_149__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_149__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_149__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_149__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_149__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_150__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_150__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_150__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_150__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_150__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_151__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_151__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_151__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_151__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_151__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_152__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer (\\frac{3) appears to be an incomplete or truncated expression, and the model's answer (3/5) is a different numerical value. These are not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_152__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_152__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_152__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_152__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_153__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_153__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_153__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_153__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_153__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_154__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_154__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_154__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_154__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_154__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_155__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_155__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_155__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_155__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_155__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_156__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_156__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_156__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_156__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_156__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_157__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_157__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_157__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_157__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_157__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_158__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_158__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_158__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_158__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_158__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_159__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_159__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_159__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_159__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_159__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_160__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_160__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_160__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_160__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_160__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_161__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_161__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_161__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_161__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_161__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_162__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_162__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_162__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_162__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_162__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_163__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_163__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_163__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_163__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_163__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_164__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_164__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_164__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_164__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_164__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_165__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_165__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_165__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_165__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer $\\frac{1777}{1492}$ is not equivalent to the correct answer $\\frac{1777}{1}$. While the numerator is the same, the denominators differ, making these fractions mathematically different values.",
+      "grading_success": true
+    },
+    "math_165__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_166__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_166__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_166__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nExplanation: While both the correct answer (\\frac{1}{4}) and the model answer (100/1) are fractions, they represent very different numerical values. \\frac{1}{4} = 0.25, while 100/1 = 100. These are not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_166__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_166__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_167__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_167__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_167__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_167__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_167__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_168__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_168__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_168__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_168__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_168__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_169__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_169__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_169__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_169__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_169__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_170__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer \"**\" is not mathematically equivalent to the correct answer of 50.",
+      "grading_success": true
+    },
+    "math_170__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_170__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_170__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_170__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_171__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_171__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_171__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_171__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_171__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_172__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_172__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_172__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_172__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_172__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_173__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_173__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 71^\\circ (71 degrees), but the model's answer is 109, which is a different numerical value and not equivalent.",
+      "grading_success": true
+    },
+    "math_173__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nExplanation: The correct answer is 71^\\circ (71 degrees), but the model's answer is 109, which is a different numerical value and does not represent the same angle. They are not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_173__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_173__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_174__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_174__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_174__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_174__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_174__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_175__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_175__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_175__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_175__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_175__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_176__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_176__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_176__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_176__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_176__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_177__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_177__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_177__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_177__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_177__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_178__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is an equation (\\tan \\theta = 2\\theta), while the model's answer is simply \"(B)\", which does not match the mathematical expression. Without seeing the specific context of multiple choice options, this cannot be considered equivalent to the correct trigonometric equation.",
+      "grading_success": true
+    },
+    "math_178__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer \"(B)\" does not match the correct answer of \"\\tan \\theta = 2\\theta\", and there is no mathematical equivalence between these two expressions. The correct answer requires a specific trigonometric relationship, while the model's answer appears to be a placeholder letter choice.",
+      "grading_success": true
+    },
+    "math_178__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe reason is that the model's answer is just \"(B)\", which does not represent the mathematical equation \\tan \\theta = 2\\theta. The answer should be the actual equation, not a letter or option marker. The model's response does not match the correct mathematical statement.",
+      "grading_success": true
+    },
+    "math_178__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nExplanation: The model's answer is simply \"(B)\", which is not a mathematical expression and does not match the correct answer of \\tan \\theta = 2\\theta. The correct answer requires showing the actual mathematical relationship between tan \u03b8 and 2\u03b8, not just selecting an option letter.",
+      "grading_success": true
+    },
+    "math_178__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_179__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_179__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_179__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_179__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_179__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_180__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_180__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_180__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_180__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_180__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_181__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_181__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_181__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_181__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_181__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_182__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_182__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_182__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_182__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_182__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_183__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_183__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_183__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_183__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_183__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_184__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_184__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_184__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_184__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_184__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_185__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_185__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_185__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_185__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_185__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_186__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_186__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_186__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_186__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_186__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_187__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_187__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_187__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_187__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_187__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_188__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_188__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is \\tfrac{5}{151}, while the model answer is $\\frac{51}{50}$. These are not mathematically equivalent values. The fractions have different numerators and denominators, and their decimal values are different.",
+      "grading_success": true
+    },
+    "math_188__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_188__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_188__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is $\\frac{5151}{1}$ or simply 5151, while the model answer is $\\frac{101}{50}$ which simplifies to 2.02 - these are not equivalent values.",
+      "grading_success": true
+    },
+    "math_189__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_189__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_189__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_189__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_189__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is 22 - 8\u221a7, which is an exact algebraic expression, while the model's answer is 4/5, a different numerical value. These are not mathematically equivalent.",
+      "grading_success": true
+    },
+    "math_190__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_190__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_190__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_190__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_190__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_191__budget_0__run_1": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -2010012, while the model answer is -2004\u00b2/(2 + 2004\u00b2), which is a different mathematical expression and does not simplify to the same value as the correct answer.",
+      "grading_success": true
+    },
+    "math_191__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_191__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -2010012/1, while the model's answer is -2010012/2010013. These are not mathematically equivalent because the denominators are different, and the fractions are not simplifiable to the same value.",
+      "grading_success": true
+    },
+    "math_191__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe model's answer (-1) is not equivalent to the correct answer (-\\frac{2010012}) in this case. While the negative sign is the same, the actual numeric value is completely different.\n\nThe model answer does not match the correct fraction of -\\frac{2010012}, so the answer is INCORRECT.",
+      "grading_success": true
+    },
+    "math_191__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT\n\nThe correct answer is -\\frac{2010012} and the model's answer is a different and complex expression -(2005\u2074 - 1)/(2003\u2074 + 1), which does not appear to simplify to the same value.",
+      "grading_success": true
+    },
+    "math_192__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_192__budget_0__run_2": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_192__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_192__budget_0__run_4": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_192__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_193__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_193__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_193__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_193__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_193__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_194__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_194__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_194__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_194__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_194__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_195__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_195__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_195__budget_0__run_3": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_195__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_195__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_196__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_196__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_196__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_196__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_196__budget_0__run_5": {
+      "is_correct": false,
+      "grader_response": "INCORRECT",
+      "grading_success": true
+    },
+    "math_197__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_197__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_197__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_197__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_197__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_198__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_198__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_198__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_198__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_198__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_199__budget_0__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_199__budget_0__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_199__budget_0__run_3": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_199__budget_0__run_4": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_199__budget_0__run_5": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_1024__run_1": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    },
+    "math_000__budget_1024__run_2": {
+      "is_correct": true,
+      "grader_response": "CORRECT",
+      "grading_success": true
+    }
+  }
+}
